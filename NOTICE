@@ -1,0 +1,11 @@
+NOTICE
+
+This entry implements Herbert Kociemba's two-phase algorithm for solving the
+Rubik's Cube, as popularised by the cubejs (MIT, Petri Lehtinen) and min2phase
+(Ludovic Fernandez, derived from Kociemba's cubejs work) projects. The code in
+main.ts is an independent implementation written for this entry; the coordinate
+system, pruning-table layout and phase structure follow the published algorithm.
+
+The competition's house baseline, "Kociemba Two-Phase" (two-phase 1.0.0), was
+used only as a correctness and performance reference; no baseline code is copied
+into this repository.
